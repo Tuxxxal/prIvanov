@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="d90848526f864c5bb9dfc096c9f7cd2f" Name="Diagram1">
+        <EntityTypeShape EntityType="MedicalInsuranceModel.ClaimServices" Width="1.5" PointX="8.25" PointY="3.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="MedicalInsuranceModel.ClaimStatuses" Width="1.5" PointX="3.75" PointY="7.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="MedicalInsuranceModel.ClaimTypes" Width="1.5" PointX="3.75" PointY="10.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MedicalInsuranceModel.Clients" Width="1.5" PointX="1.5" PointY="12.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="MedicalInsuranceModel.Contracts" Width="1.5" PointX="3.75" PointY="14" IsExpanded="true" />
+        <EntityTypeShape EntityType="MedicalInsuranceModel.Inspectors" Width="1.5" PointX="1.5" PointY="20.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="MedicalInsuranceModel.InstitutionPayments" Width="1.5" PointX="11.25" PointY="3.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="MedicalInsuranceModel.InstitutionServices" Width="1.5" PointX="3" PointY="3.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="MedicalInsuranceModel.InsuranceClaims" Width="1.5" PointX="6" PointY="3" IsExpanded="true" />
+        <EntityTypeShape EntityType="MedicalInsuranceModel.MedicalInstitutions" Width="1.5" PointX="0.75" PointY="3.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="MedicalInsuranceModel.PaymentStatuses" Width="1.5" PointX="9" PointY="1.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="MedicalInsuranceModel.ServiceTypes" Width="1.5" PointX="0.75" PointY="1.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MedicalInsuranceModel.sysdiagrams" Width="1.5" PointX="2.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="MedicalInsuranceModel.TaxPayments" Width="1.5" PointX="6" PointY="14.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="MedicalInsuranceModel.TaxTypes" Width="1.5" PointX="3.75" PointY="18.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="MedicalInsuranceModel.UserRoles" Width="1.5" PointX="1.5" PointY="17.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="MedicalInsuranceModel.Users" Width="1.5" PointX="1.5" PointY="8.75" IsExpanded="true" />
+        <AssociationConnector Association="MedicalInsuranceModel.FK__ClaimServ__Claim__656C112C" ManuallyRouted="false" />
+        <AssociationConnector Association="MedicalInsuranceModel.FK__ClaimServ__Servi__66603565" ManuallyRouted="false" />
+        <AssociationConnector Association="MedicalInsuranceModel.FK__Insurance__Statu__619B8048" ManuallyRouted="false" />
+        <AssociationConnector Association="MedicalInsuranceModel.FK__Insurance__TypeI__60A75C0F" ManuallyRouted="false" />
+        <AssociationConnector Association="MedicalInsuranceModel.FK__Clients__UserID__48CFD27E" ManuallyRouted="false" />
+        <AssociationConnector Association="MedicalInsuranceModel.FK__Contracts__Clien__5629CD9C" ManuallyRouted="false" />
+        <AssociationConnector Association="MedicalInsuranceModel.FK__Contracts__Inspe__571DF1D5" ManuallyRouted="false" />
+        <AssociationConnector Association="MedicalInsuranceModel.FK__Insurance__Contr__5EBF139D" ManuallyRouted="false" />
+        <AssociationConnector Association="MedicalInsuranceModel.FK__TaxPaymen__Contr__6B24EA82" ManuallyRouted="false" />
+        <AssociationConnector Association="MedicalInsuranceModel.FK__Inspector__UserI__440B1D61" ManuallyRouted="false" />
+        <AssociationConnector Association="MedicalInsuranceModel.FK__Instituti__Claim__71D1E811" ManuallyRouted="false" />
+        <AssociationConnector Association="MedicalInsuranceModel.FK__Instituti__Payme__72C60C4A" ManuallyRouted="false" />
+        <AssociationConnector Association="MedicalInsuranceModel.FK__Instituti__Insti__5070F446" ManuallyRouted="false" />
+        <AssociationConnector Association="MedicalInsuranceModel.FK__Instituti__Servi__5165187F" ManuallyRouted="false" />
+        <AssociationConnector Association="MedicalInsuranceModel.FK__Insurance__Insti__5FB337D6" ManuallyRouted="false" />
+        <AssociationConnector Association="MedicalInsuranceModel.FK__TaxPaymen__TaxTy__6C190EBB" ManuallyRouted="false" />
+        <AssociationConnector Association="MedicalInsuranceModel.FK__Users__RoleID__3D5E1FD2" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

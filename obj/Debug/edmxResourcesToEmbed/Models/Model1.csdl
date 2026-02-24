@@ -1,0 +1,496 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="MedicalInsuranceModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+  <EntityType Name="ClaimServices">
+    <Key>
+      <PropertyRef Name="ClaimServiceID" />
+    </Key>
+    <Property Name="ClaimServiceID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="ClaimID" Type="Int32" Nullable="false" />
+    <Property Name="ServiceID" Type="Int32" Nullable="false" />
+    <Property Name="Quantity" Type="Int32" Nullable="false" />
+    <Property Name="ActualCost" Type="Decimal" Precision="15" Scale="2" Nullable="false" />
+    <NavigationProperty Name="InsuranceClaims" Relationship="Self.FK__ClaimServ__Claim__656C112C" FromRole="ClaimServices" ToRole="InsuranceClaims" />
+    <NavigationProperty Name="InstitutionServices" Relationship="Self.FK__ClaimServ__Servi__66603565" FromRole="ClaimServices" ToRole="InstitutionServices" />
+  </EntityType>
+  <EntityType Name="ClaimStatuses">
+    <Key>
+      <PropertyRef Name="StatusID" />
+    </Key>
+    <Property Name="StatusID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="StatusName" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Description" Type="String" MaxLength="200" FixedLength="false" Unicode="true" />
+    <NavigationProperty Name="InsuranceClaims" Relationship="Self.FK__Insurance__Statu__619B8048" FromRole="ClaimStatuses" ToRole="InsuranceClaims" />
+  </EntityType>
+  <EntityType Name="ClaimTypes">
+    <Key>
+      <PropertyRef Name="TypeID" />
+    </Key>
+    <Property Name="TypeID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="TypeName" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Description" Type="String" MaxLength="500" FixedLength="false" Unicode="true" />
+    <NavigationProperty Name="InsuranceClaims" Relationship="Self.FK__Insurance__TypeI__60A75C0F" FromRole="ClaimTypes" ToRole="InsuranceClaims" />
+  </EntityType>
+  <EntityType Name="Clients">
+    <Key>
+      <PropertyRef Name="ClientID" />
+    </Key>
+    <Property Name="ClientID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="UserID" Type="Int32" Nullable="false" />
+    <Property Name="LastName" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="FirstName" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="MiddleName" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="BirthDate" Type="DateTime" Nullable="false" Precision="0" />
+    <Property Name="PassportSeries" Type="String" MaxLength="4" FixedLength="true" Unicode="true" Nullable="false" />
+    <Property Name="PassportNumber" Type="String" MaxLength="6" FixedLength="true" Unicode="true" Nullable="false" />
+    <NavigationProperty Name="Users" Relationship="Self.FK__Clients__UserID__48CFD27E" FromRole="Clients" ToRole="Users" />
+    <NavigationProperty Name="Contracts" Relationship="Self.FK__Contracts__Clien__5629CD9C" FromRole="Clients" ToRole="Contracts" />
+  </EntityType>
+  <EntityType Name="Contracts">
+    <Key>
+      <PropertyRef Name="ContractID" />
+    </Key>
+    <Property Name="ContractID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="ClientID" Type="Int32" Nullable="false" />
+    <Property Name="InspectorID" Type="Int32" Nullable="false" />
+    <Property Name="ContractNumber" Type="String" MaxLength="20" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="StartDate" Type="DateTime" Nullable="false" Precision="0" />
+    <Property Name="EndDate" Type="DateTime" Nullable="false" Precision="0" />
+    <Property Name="PremiumAmount" Type="Decimal" Precision="15" Scale="2" Nullable="false" />
+    <Property Name="IsActive" Type="Boolean" Nullable="false" />
+    <NavigationProperty Name="Clients" Relationship="Self.FK__Contracts__Clien__5629CD9C" FromRole="Contracts" ToRole="Clients" />
+    <NavigationProperty Name="Inspectors" Relationship="Self.FK__Contracts__Inspe__571DF1D5" FromRole="Contracts" ToRole="Inspectors" />
+    <NavigationProperty Name="InsuranceClaims" Relationship="Self.FK__Insurance__Contr__5EBF139D" FromRole="Contracts" ToRole="InsuranceClaims" />
+    <NavigationProperty Name="TaxPayments" Relationship="Self.FK__TaxPaymen__Contr__6B24EA82" FromRole="Contracts" ToRole="TaxPayments" />
+  </EntityType>
+  <EntityType Name="Inspectors">
+    <Key>
+      <PropertyRef Name="InspectorID" />
+    </Key>
+    <Property Name="InspectorID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="UserID" Type="Int32" Nullable="false" />
+    <Property Name="LastName" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="FirstName" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="MiddleName" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <NavigationProperty Name="Contracts" Relationship="Self.FK__Contracts__Inspe__571DF1D5" FromRole="Inspectors" ToRole="Contracts" />
+    <NavigationProperty Name="Users" Relationship="Self.FK__Inspector__UserI__440B1D61" FromRole="Inspectors" ToRole="Users" />
+  </EntityType>
+  <EntityType Name="InstitutionPayments">
+    <Key>
+      <PropertyRef Name="PaymentID" />
+    </Key>
+    <Property Name="PaymentID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="ClaimID" Type="Int32" Nullable="false" />
+    <Property Name="Amount" Type="Decimal" Precision="15" Scale="2" Nullable="false" />
+    <Property Name="PaymentDate" Type="DateTime" Nullable="false" Precision="0" />
+    <Property Name="PaymentStatusID" Type="Int32" Nullable="false" />
+    <NavigationProperty Name="InsuranceClaims" Relationship="Self.FK__Instituti__Claim__71D1E811" FromRole="InstitutionPayments" ToRole="InsuranceClaims" />
+    <NavigationProperty Name="PaymentStatuses" Relationship="Self.FK__Instituti__Payme__72C60C4A" FromRole="InstitutionPayments" ToRole="PaymentStatuses" />
+  </EntityType>
+  <EntityType Name="InstitutionServices">
+    <Key>
+      <PropertyRef Name="ServiceID" />
+    </Key>
+    <Property Name="ServiceID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="InstitutionID" Type="Int32" Nullable="false" />
+    <Property Name="ServiceTypeID" Type="Int32" Nullable="false" />
+    <Property Name="ServiceName" Type="String" MaxLength="100" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Description" Type="String" MaxLength="500" FixedLength="false" Unicode="true" />
+    <Property Name="StandardCost" Type="Decimal" Precision="15" Scale="2" Nullable="false" />
+    <NavigationProperty Name="ClaimServices" Relationship="Self.FK__ClaimServ__Servi__66603565" FromRole="InstitutionServices" ToRole="ClaimServices" />
+    <NavigationProperty Name="MedicalInstitutions" Relationship="Self.FK__Instituti__Insti__5070F446" FromRole="InstitutionServices" ToRole="MedicalInstitutions" />
+    <NavigationProperty Name="ServiceTypes" Relationship="Self.FK__Instituti__Servi__5165187F" FromRole="InstitutionServices" ToRole="ServiceTypes" />
+  </EntityType>
+  <EntityType Name="InsuranceClaims">
+    <Key>
+      <PropertyRef Name="ClaimID" />
+    </Key>
+    <Property Name="ClaimID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="ContractID" Type="Int32" Nullable="false" />
+    <Property Name="InstitutionID" Type="Int32" Nullable="false" />
+    <Property Name="TypeID" Type="Int32" Nullable="false" />
+    <Property Name="StatusID" Type="Int32" Nullable="false" />
+    <Property Name="ClaimNumber" Type="String" MaxLength="20" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="ClaimDate" Type="DateTime" Nullable="false" Precision="0" />
+    <Property Name="Description" Type="String" MaxLength="500" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="IsComplication" Type="Boolean" Nullable="false" />
+    <Property Name="CreatedDate" Type="DateTime" Nullable="false" Precision="3" />
+    <NavigationProperty Name="ClaimServices" Relationship="Self.FK__ClaimServ__Claim__656C112C" FromRole="InsuranceClaims" ToRole="ClaimServices" />
+    <NavigationProperty Name="ClaimStatuses" Relationship="Self.FK__Insurance__Statu__619B8048" FromRole="InsuranceClaims" ToRole="ClaimStatuses" />
+    <NavigationProperty Name="ClaimTypes" Relationship="Self.FK__Insurance__TypeI__60A75C0F" FromRole="InsuranceClaims" ToRole="ClaimTypes" />
+    <NavigationProperty Name="Contracts" Relationship="Self.FK__Insurance__Contr__5EBF139D" FromRole="InsuranceClaims" ToRole="Contracts" />
+    <NavigationProperty Name="InstitutionPayments" Relationship="Self.FK__Instituti__Claim__71D1E811" FromRole="InsuranceClaims" ToRole="InstitutionPayments" />
+    <NavigationProperty Name="MedicalInstitutions" Relationship="Self.FK__Insurance__Insti__5FB337D6" FromRole="InsuranceClaims" ToRole="MedicalInstitutions" />
+  </EntityType>
+  <EntityType Name="MedicalInstitutions">
+    <Key>
+      <PropertyRef Name="InstitutionID" />
+    </Key>
+    <Property Name="InstitutionID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Name" Type="String" MaxLength="100" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Address" Type="String" MaxLength="200" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="LicenseNumber" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <NavigationProperty Name="InstitutionServices" Relationship="Self.FK__Instituti__Insti__5070F446" FromRole="MedicalInstitutions" ToRole="InstitutionServices" />
+    <NavigationProperty Name="InsuranceClaims" Relationship="Self.FK__Insurance__Insti__5FB337D6" FromRole="MedicalInstitutions" ToRole="InsuranceClaims" />
+  </EntityType>
+  <EntityType Name="PaymentStatuses">
+    <Key>
+      <PropertyRef Name="PaymentStatusID" />
+    </Key>
+    <Property Name="PaymentStatusID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="StatusName" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <NavigationProperty Name="InstitutionPayments" Relationship="Self.FK__Instituti__Payme__72C60C4A" FromRole="PaymentStatuses" ToRole="InstitutionPayments" />
+  </EntityType>
+  <EntityType Name="ServiceTypes">
+    <Key>
+      <PropertyRef Name="ServiceTypeID" />
+    </Key>
+    <Property Name="ServiceTypeID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="TypeName" Type="String" MaxLength="100" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Description" Type="String" MaxLength="500" FixedLength="false" Unicode="true" />
+    <NavigationProperty Name="InstitutionServices" Relationship="Self.FK__Instituti__Servi__5165187F" FromRole="ServiceTypes" ToRole="InstitutionServices" />
+  </EntityType>
+  <EntityType Name="sysdiagrams">
+    <Key>
+      <PropertyRef Name="diagram_id" />
+    </Key>
+    <Property Name="name" Type="String" MaxLength="128" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="principal_id" Type="Int32" Nullable="false" />
+    <Property Name="diagram_id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="version" Type="Int32" />
+    <Property Name="definition" Type="Binary" MaxLength="Max" FixedLength="false" />
+  </EntityType>
+  <EntityType Name="TaxPayments">
+    <Key>
+      <PropertyRef Name="TaxPaymentID" />
+    </Key>
+    <Property Name="TaxPaymentID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="ContractID" Type="Int32" Nullable="false" />
+    <Property Name="TaxTypeID" Type="Int32" Nullable="false" />
+    <Property Name="Amount" Type="Decimal" Precision="15" Scale="2" Nullable="false" />
+    <Property Name="PaymentDate" Type="DateTime" Nullable="false" Precision="0" />
+    <NavigationProperty Name="Contracts" Relationship="Self.FK__TaxPaymen__Contr__6B24EA82" FromRole="TaxPayments" ToRole="Contracts" />
+    <NavigationProperty Name="TaxTypes" Relationship="Self.FK__TaxPaymen__TaxTy__6C190EBB" FromRole="TaxPayments" ToRole="TaxTypes" />
+  </EntityType>
+  <EntityType Name="TaxTypes">
+    <Key>
+      <PropertyRef Name="TaxTypeID" />
+    </Key>
+    <Property Name="TaxTypeID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="TypeName" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="TaxRate" Type="Decimal" Precision="5" Scale="2" Nullable="false" />
+    <NavigationProperty Name="TaxPayments" Relationship="Self.FK__TaxPaymen__TaxTy__6C190EBB" FromRole="TaxTypes" ToRole="TaxPayments" />
+  </EntityType>
+  <EntityType Name="UserRoles">
+    <Key>
+      <PropertyRef Name="RoleID" />
+    </Key>
+    <Property Name="RoleID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="RoleName" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <NavigationProperty Name="Users" Relationship="Self.FK__Users__RoleID__3D5E1FD2" FromRole="UserRoles" ToRole="Users" />
+  </EntityType>
+  <EntityType Name="Users">
+    <Key>
+      <PropertyRef Name="UserID" />
+    </Key>
+    <Property Name="UserID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Email" Type="String" MaxLength="100" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="PasswordHash" Type="String" MaxLength="255" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="RoleID" Type="Int32" Nullable="false" />
+    <Property Name="CreatedDate" Type="DateTime" Nullable="false" Precision="3" />
+    <Property Name="IsActive" Type="Boolean" Nullable="false" />
+    <NavigationProperty Name="Clients" Relationship="Self.FK__Clients__UserID__48CFD27E" FromRole="Users" ToRole="Clients" />
+    <NavigationProperty Name="Inspectors" Relationship="Self.FK__Inspector__UserI__440B1D61" FromRole="Users" ToRole="Inspectors" />
+    <NavigationProperty Name="UserRoles" Relationship="Self.FK__Users__RoleID__3D5E1FD2" FromRole="Users" ToRole="UserRoles" />
+  </EntityType>
+  <Association Name="FK__ClaimServ__Claim__656C112C">
+    <End Role="InsuranceClaims" Type="Self.InsuranceClaims" Multiplicity="1" />
+    <End Role="ClaimServices" Type="Self.ClaimServices" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="InsuranceClaims">
+        <PropertyRef Name="ClaimID" />
+      </Principal>
+      <Dependent Role="ClaimServices">
+        <PropertyRef Name="ClaimID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__ClaimServ__Servi__66603565">
+    <End Role="InstitutionServices" Type="Self.InstitutionServices" Multiplicity="1" />
+    <End Role="ClaimServices" Type="Self.ClaimServices" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="InstitutionServices">
+        <PropertyRef Name="ServiceID" />
+      </Principal>
+      <Dependent Role="ClaimServices">
+        <PropertyRef Name="ServiceID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__Insurance__Statu__619B8048">
+    <End Role="ClaimStatuses" Type="Self.ClaimStatuses" Multiplicity="1" />
+    <End Role="InsuranceClaims" Type="Self.InsuranceClaims" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="ClaimStatuses">
+        <PropertyRef Name="StatusID" />
+      </Principal>
+      <Dependent Role="InsuranceClaims">
+        <PropertyRef Name="StatusID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__Insurance__TypeI__60A75C0F">
+    <End Role="ClaimTypes" Type="Self.ClaimTypes" Multiplicity="1" />
+    <End Role="InsuranceClaims" Type="Self.InsuranceClaims" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="ClaimTypes">
+        <PropertyRef Name="TypeID" />
+      </Principal>
+      <Dependent Role="InsuranceClaims">
+        <PropertyRef Name="TypeID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__Clients__UserID__48CFD27E">
+    <End Role="Users" Type="Self.Users" Multiplicity="1" />
+    <End Role="Clients" Type="Self.Clients" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Users">
+        <PropertyRef Name="UserID" />
+      </Principal>
+      <Dependent Role="Clients">
+        <PropertyRef Name="UserID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__Contracts__Clien__5629CD9C">
+    <End Role="Clients" Type="Self.Clients" Multiplicity="1" />
+    <End Role="Contracts" Type="Self.Contracts" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Clients">
+        <PropertyRef Name="ClientID" />
+      </Principal>
+      <Dependent Role="Contracts">
+        <PropertyRef Name="ClientID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__Contracts__Inspe__571DF1D5">
+    <End Role="Inspectors" Type="Self.Inspectors" Multiplicity="1" />
+    <End Role="Contracts" Type="Self.Contracts" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Inspectors">
+        <PropertyRef Name="InspectorID" />
+      </Principal>
+      <Dependent Role="Contracts">
+        <PropertyRef Name="InspectorID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__Insurance__Contr__5EBF139D">
+    <End Role="Contracts" Type="Self.Contracts" Multiplicity="1" />
+    <End Role="InsuranceClaims" Type="Self.InsuranceClaims" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Contracts">
+        <PropertyRef Name="ContractID" />
+      </Principal>
+      <Dependent Role="InsuranceClaims">
+        <PropertyRef Name="ContractID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__TaxPaymen__Contr__6B24EA82">
+    <End Role="Contracts" Type="Self.Contracts" Multiplicity="1" />
+    <End Role="TaxPayments" Type="Self.TaxPayments" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Contracts">
+        <PropertyRef Name="ContractID" />
+      </Principal>
+      <Dependent Role="TaxPayments">
+        <PropertyRef Name="ContractID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__Inspector__UserI__440B1D61">
+    <End Role="Users" Type="Self.Users" Multiplicity="1" />
+    <End Role="Inspectors" Type="Self.Inspectors" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Users">
+        <PropertyRef Name="UserID" />
+      </Principal>
+      <Dependent Role="Inspectors">
+        <PropertyRef Name="UserID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__Instituti__Claim__71D1E811">
+    <End Role="InsuranceClaims" Type="Self.InsuranceClaims" Multiplicity="1" />
+    <End Role="InstitutionPayments" Type="Self.InstitutionPayments" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="InsuranceClaims">
+        <PropertyRef Name="ClaimID" />
+      </Principal>
+      <Dependent Role="InstitutionPayments">
+        <PropertyRef Name="ClaimID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__Instituti__Payme__72C60C4A">
+    <End Role="PaymentStatuses" Type="Self.PaymentStatuses" Multiplicity="1" />
+    <End Role="InstitutionPayments" Type="Self.InstitutionPayments" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="PaymentStatuses">
+        <PropertyRef Name="PaymentStatusID" />
+      </Principal>
+      <Dependent Role="InstitutionPayments">
+        <PropertyRef Name="PaymentStatusID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__Instituti__Insti__5070F446">
+    <End Role="MedicalInstitutions" Type="Self.MedicalInstitutions" Multiplicity="1" />
+    <End Role="InstitutionServices" Type="Self.InstitutionServices" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="MedicalInstitutions">
+        <PropertyRef Name="InstitutionID" />
+      </Principal>
+      <Dependent Role="InstitutionServices">
+        <PropertyRef Name="InstitutionID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__Instituti__Servi__5165187F">
+    <End Role="ServiceTypes" Type="Self.ServiceTypes" Multiplicity="1" />
+    <End Role="InstitutionServices" Type="Self.InstitutionServices" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="ServiceTypes">
+        <PropertyRef Name="ServiceTypeID" />
+      </Principal>
+      <Dependent Role="InstitutionServices">
+        <PropertyRef Name="ServiceTypeID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__Insurance__Insti__5FB337D6">
+    <End Role="MedicalInstitutions" Type="Self.MedicalInstitutions" Multiplicity="1" />
+    <End Role="InsuranceClaims" Type="Self.InsuranceClaims" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="MedicalInstitutions">
+        <PropertyRef Name="InstitutionID" />
+      </Principal>
+      <Dependent Role="InsuranceClaims">
+        <PropertyRef Name="InstitutionID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__TaxPaymen__TaxTy__6C190EBB">
+    <End Role="TaxTypes" Type="Self.TaxTypes" Multiplicity="1" />
+    <End Role="TaxPayments" Type="Self.TaxPayments" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TaxTypes">
+        <PropertyRef Name="TaxTypeID" />
+      </Principal>
+      <Dependent Role="TaxPayments">
+        <PropertyRef Name="TaxTypeID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__Users__RoleID__3D5E1FD2">
+    <End Role="UserRoles" Type="Self.UserRoles" Multiplicity="1" />
+    <End Role="Users" Type="Self.Users" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="UserRoles">
+        <PropertyRef Name="RoleID" />
+      </Principal>
+      <Dependent Role="Users">
+        <PropertyRef Name="RoleID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityContainer Name="MedicalInsuranceEntities" annotation:LazyLoadingEnabled="true">
+    <EntitySet Name="ClaimServices" EntityType="Self.ClaimServices" />
+    <EntitySet Name="ClaimStatuses" EntityType="Self.ClaimStatuses" />
+    <EntitySet Name="ClaimTypes" EntityType="Self.ClaimTypes" />
+    <EntitySet Name="Clients" EntityType="Self.Clients" />
+    <EntitySet Name="Contracts" EntityType="Self.Contracts" />
+    <EntitySet Name="Inspectors" EntityType="Self.Inspectors" />
+    <EntitySet Name="InstitutionPayments" EntityType="Self.InstitutionPayments" />
+    <EntitySet Name="InstitutionServices" EntityType="Self.InstitutionServices" />
+    <EntitySet Name="InsuranceClaims" EntityType="Self.InsuranceClaims" />
+    <EntitySet Name="MedicalInstitutions" EntityType="Self.MedicalInstitutions" />
+    <EntitySet Name="PaymentStatuses" EntityType="Self.PaymentStatuses" />
+    <EntitySet Name="ServiceTypes" EntityType="Self.ServiceTypes" />
+    <EntitySet Name="sysdiagrams" EntityType="Self.sysdiagrams" />
+    <EntitySet Name="TaxPayments" EntityType="Self.TaxPayments" />
+    <EntitySet Name="TaxTypes" EntityType="Self.TaxTypes" />
+    <EntitySet Name="UserRoles" EntityType="Self.UserRoles" />
+    <EntitySet Name="Users" EntityType="Self.Users" />
+    <AssociationSet Name="FK__ClaimServ__Claim__656C112C" Association="Self.FK__ClaimServ__Claim__656C112C">
+      <End Role="InsuranceClaims" EntitySet="InsuranceClaims" />
+      <End Role="ClaimServices" EntitySet="ClaimServices" />
+    </AssociationSet>
+    <AssociationSet Name="FK__ClaimServ__Servi__66603565" Association="Self.FK__ClaimServ__Servi__66603565">
+      <End Role="InstitutionServices" EntitySet="InstitutionServices" />
+      <End Role="ClaimServices" EntitySet="ClaimServices" />
+    </AssociationSet>
+    <AssociationSet Name="FK__Insurance__Statu__619B8048" Association="Self.FK__Insurance__Statu__619B8048">
+      <End Role="ClaimStatuses" EntitySet="ClaimStatuses" />
+      <End Role="InsuranceClaims" EntitySet="InsuranceClaims" />
+    </AssociationSet>
+    <AssociationSet Name="FK__Insurance__TypeI__60A75C0F" Association="Self.FK__Insurance__TypeI__60A75C0F">
+      <End Role="ClaimTypes" EntitySet="ClaimTypes" />
+      <End Role="InsuranceClaims" EntitySet="InsuranceClaims" />
+    </AssociationSet>
+    <AssociationSet Name="FK__Clients__UserID__48CFD27E" Association="Self.FK__Clients__UserID__48CFD27E">
+      <End Role="Users" EntitySet="Users" />
+      <End Role="Clients" EntitySet="Clients" />
+    </AssociationSet>
+    <AssociationSet Name="FK__Contracts__Clien__5629CD9C" Association="Self.FK__Contracts__Clien__5629CD9C">
+      <End Role="Clients" EntitySet="Clients" />
+      <End Role="Contracts" EntitySet="Contracts" />
+    </AssociationSet>
+    <AssociationSet Name="FK__Contracts__Inspe__571DF1D5" Association="Self.FK__Contracts__Inspe__571DF1D5">
+      <End Role="Inspectors" EntitySet="Inspectors" />
+      <End Role="Contracts" EntitySet="Contracts" />
+    </AssociationSet>
+    <AssociationSet Name="FK__Insurance__Contr__5EBF139D" Association="Self.FK__Insurance__Contr__5EBF139D">
+      <End Role="Contracts" EntitySet="Contracts" />
+      <End Role="InsuranceClaims" EntitySet="InsuranceClaims" />
+    </AssociationSet>
+    <AssociationSet Name="FK__TaxPaymen__Contr__6B24EA82" Association="Self.FK__TaxPaymen__Contr__6B24EA82">
+      <End Role="Contracts" EntitySet="Contracts" />
+      <End Role="TaxPayments" EntitySet="TaxPayments" />
+    </AssociationSet>
+    <AssociationSet Name="FK__Inspector__UserI__440B1D61" Association="Self.FK__Inspector__UserI__440B1D61">
+      <End Role="Users" EntitySet="Users" />
+      <End Role="Inspectors" EntitySet="Inspectors" />
+    </AssociationSet>
+    <AssociationSet Name="FK__Instituti__Claim__71D1E811" Association="Self.FK__Instituti__Claim__71D1E811">
+      <End Role="InsuranceClaims" EntitySet="InsuranceClaims" />
+      <End Role="InstitutionPayments" EntitySet="InstitutionPayments" />
+    </AssociationSet>
+    <AssociationSet Name="FK__Instituti__Payme__72C60C4A" Association="Self.FK__Instituti__Payme__72C60C4A">
+      <End Role="PaymentStatuses" EntitySet="PaymentStatuses" />
+      <End Role="InstitutionPayments" EntitySet="InstitutionPayments" />
+    </AssociationSet>
+    <AssociationSet Name="FK__Instituti__Insti__5070F446" Association="Self.FK__Instituti__Insti__5070F446">
+      <End Role="MedicalInstitutions" EntitySet="MedicalInstitutions" />
+      <End Role="InstitutionServices" EntitySet="InstitutionServices" />
+    </AssociationSet>
+    <AssociationSet Name="FK__Instituti__Servi__5165187F" Association="Self.FK__Instituti__Servi__5165187F">
+      <End Role="ServiceTypes" EntitySet="ServiceTypes" />
+      <End Role="InstitutionServices" EntitySet="InstitutionServices" />
+    </AssociationSet>
+    <AssociationSet Name="FK__Insurance__Insti__5FB337D6" Association="Self.FK__Insurance__Insti__5FB337D6">
+      <End Role="MedicalInstitutions" EntitySet="MedicalInstitutions" />
+      <End Role="InsuranceClaims" EntitySet="InsuranceClaims" />
+    </AssociationSet>
+    <AssociationSet Name="FK__TaxPaymen__TaxTy__6C190EBB" Association="Self.FK__TaxPaymen__TaxTy__6C190EBB">
+      <End Role="TaxTypes" EntitySet="TaxTypes" />
+      <End Role="TaxPayments" EntitySet="TaxPayments" />
+    </AssociationSet>
+    <AssociationSet Name="FK__Users__RoleID__3D5E1FD2" Association="Self.FK__Users__RoleID__3D5E1FD2">
+      <End Role="UserRoles" EntitySet="UserRoles" />
+      <End Role="Users" EntitySet="Users" />
+    </AssociationSet>
+  </EntityContainer>
+</Schema>

@@ -1,0 +1,100 @@
+﻿<!-- Pages/Autho.xaml -->
+<Page x:Class="WpfApp1.Pages.Autho"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Авторизация">
+
+    <Grid Margin="30">
+        <ScrollViewer VerticalScrollBarVisibility="Auto">
+            <StackPanel MaxWidth="400" 
+                        HorizontalAlignment="Center" 
+                        VerticalAlignment="Center">
+
+                <TextBlock Text="Авторизация" 
+                           FontSize="22" 
+                           FontWeight="Bold" 
+                           HorizontalAlignment="Center" 
+                           Margin="0,0,0,25"/>
+
+                <TextBlock Text="Логин (Email):" Margin="0,0,0,5"/>
+                <TextBox x:Name="txtbLogin" Padding="6" Height="32"/>
+
+                <TextBlock Text="Пароль:" Margin="0,15,0,5"/>
+                <PasswordBox x:Name="pswbPassword" Padding="6" Height="32"/>
+
+                <!-- Капча (скрыта по умолчанию) -->
+                <TextBlock x:Name="tblCaptcha" 
+                           Visibility="Collapsed" 
+                           FontSize="18" 
+                           HorizontalAlignment="Center" 
+                           Margin="0,15,0,5"/>
+                <TextBox x:Name="tbCaptcha" 
+                         Visibility="Collapsed" 
+                         HorizontalAlignment="Center" 
+                         Width="160" 
+                         Height="32" 
+                         Padding="6" 
+                         MaxLength="6"/>
+
+                <!-- Таймер блокировки -->
+                <TextBlock x:Name="txtBlockTimer"
+                           Text=""
+                           Foreground="Red"
+                           FontWeight="Bold"
+                           HorizontalAlignment="Center"
+                           Margin="0,10,0,15"
+                           Visibility="Collapsed"/>
+
+                <!-- Кнопки входа -->
+                <StackPanel Orientation="Horizontal" 
+                            HorizontalAlignment="Center" 
+                            Margin="0,10,0,20">
+                    <Button x:Name="btnEnterGuests" 
+                            Content="Войти как гость" 
+                            Padding="12,4" 
+                            Click="btnEnterGuests_Click"
+                            MinWidth="130"/>
+                    <Button x:Name="btnEnter" 
+                            Content="Войти" 
+                            Padding="12,4" 
+                            Click="btnEnter_Click"
+                            MinWidth="100" 
+                            Margin="10,0,0,0"/>
+                </StackPanel>
+
+                <!-- Кнопка регистрации -->
+                <Button x:Name="btnRegister" 
+                        Content="Зарегистрироваться" 
+                        Padding="10,6" 
+                        Click="btnRegister_Click"
+                        HorizontalAlignment="Stretch"/>
+
+                <!-- Панель регистрации (если используется) -->
+                <Border x:Name="regPanel" 
+                        Visibility="Collapsed" 
+                        Margin="0,25,0,0" 
+                        Padding="15" 
+                        Background="#F8F8F8" 
+                        BorderBrush="#DDDDDD" 
+                        BorderThickness="1" 
+                        CornerRadius="6">
+                    <StackPanel>
+                        <TextBlock Text="Выберите роль:" 
+                                   FontWeight="Bold" 
+                                   Margin="0,0,0,10"/>
+                        <ComboBox x:Name="cmbRole" 
+                                  DisplayMemberPath="RoleName" 
+                                  SelectedValuePath="RoleID" 
+                                  Height="32" 
+                                  Padding="4"/>
+                        <Button Content="Подтвердить регистрацию" 
+                                Padding="8,4" 
+                                Click="btnConfirmRegister_Click" 
+                                HorizontalAlignment="Stretch" 
+                                Margin="0,15,0,0"/>
+                    </StackPanel>
+                </Border>
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</Page>

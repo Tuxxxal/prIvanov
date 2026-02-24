@@ -1,0 +1,347 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u0412\u0410\u0414\u0418\u041C\\Desktop\\3 \u043A\u0443\u0440\u0441\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u043A\u0430 6\\WpfApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{95287168-715E-4758-823F-BF9004DA33EB}|WpfApp1.csproj|c:\\users\\\u0432\u0430\u0434\u0438\u043C\\desktop\\3 \u043A\u0443\u0440\u0441\\\u043F\u0440\u0430\u043A\u0442\u0438\u0447\u043A\u0430 6\\wpfapp1\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95287168-715E-4758-823F-BF9004DA33EB}|WpfApp1.csproj|solutionrelative:models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95287168-715E-4758-823F-BF9004DA33EB}|WpfApp1.csproj|C:\\Users\\\u0412\u0410\u0414\u0418\u041C\\Desktop\\3 \u043A\u0443\u0440\u0441\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u043A\u0430 6\\WpfApp1\\pages\\admin\\adminstaffedit.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95287168-715E-4758-823F-BF9004DA33EB}|WpfApp1.csproj|solutionrelative:pages\\admin\\adminstaffedit.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95287168-715E-4758-823F-BF9004DA33EB}|WpfApp1.csproj|C:\\Users\\\u0412\u0410\u0414\u0418\u041C\\Desktop\\3 \u043A\u0443\u0440\u0441\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u043A\u0430 6\\WpfApp1\\validators\\employeevalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95287168-715E-4758-823F-BF9004DA33EB}|WpfApp1.csproj|solutionrelative:validators\\employeevalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95287168-715E-4758-823F-BF9004DA33EB}|WpfApp1.csproj|C:\\Users\\\u0412\u0410\u0414\u0418\u041C\\Desktop\\3 \u043A\u0443\u0440\u0441\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u043A\u0430 6\\WpfApp1\\pages\\admin\\adminstaffedit.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{95287168-715E-4758-823F-BF9004DA33EB}|WpfApp1.csproj|solutionrelative:pages\\admin\\adminstaffedit.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95287168-715E-4758-823F-BF9004DA33EB}|WpfApp1.csproj|C:\\Users\\\u0412\u0410\u0414\u0418\u041C\\Desktop\\3 \u043A\u0443\u0440\u0441\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u043A\u0430 6\\WpfApp1\\pages\\admin\\adminstafflist.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{95287168-715E-4758-823F-BF9004DA33EB}|WpfApp1.csproj|solutionrelative:pages\\admin\\adminstafflist.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95287168-715E-4758-823F-BF9004DA33EB}|WpfApp1.csproj|C:\\Users\\\u0412\u0410\u0414\u0418\u041C\\Desktop\\3 \u043A\u0443\u0440\u0441\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u043A\u0430 6\\WpfApp1\\pages\\admin\\adminstafflist.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95287168-715E-4758-823F-BF9004DA33EB}|WpfApp1.csproj|solutionrelative:pages\\admin\\adminstafflist.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95287168-715E-4758-823F-BF9004DA33EB}|WpfApp1.csproj|C:\\Users\\\u0412\u0410\u0414\u0418\u041C\\Desktop\\3 \u043A\u0443\u0440\u0441\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u043A\u0430 6\\WpfApp1\\pages\\register.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95287168-715E-4758-823F-BF9004DA33EB}|WpfApp1.csproj|solutionrelative:pages\\register.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95287168-715E-4758-823F-BF9004DA33EB}|WpfApp1.csproj|C:\\Users\\\u0412\u0410\u0414\u0418\u041C\\Desktop\\3 \u043A\u0443\u0440\u0441\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u043A\u0430 6\\WpfApp1\\pages\\register.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{95287168-715E-4758-823F-BF9004DA33EB}|WpfApp1.csproj|solutionrelative:pages\\register.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95287168-715E-4758-823F-BF9004DA33EB}|WpfApp1.csproj|C:\\Users\\\u0412\u0410\u0414\u0418\u041C\\Desktop\\3 \u043A\u0443\u0440\u0441\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u043A\u0430 6\\WpfApp1\\pages\\autho.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95287168-715E-4758-823F-BF9004DA33EB}|WpfApp1.csproj|solutionrelative:pages\\autho.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95287168-715E-4758-823F-BF9004DA33EB}|WpfApp1.csproj|C:\\Users\\\u0412\u0410\u0414\u0418\u041C\\Desktop\\3 \u043A\u0443\u0440\u0441\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u043A\u0430 6\\WpfApp1\\pages\\autho.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{95287168-715E-4758-823F-BF9004DA33EB}|WpfApp1.csproj|solutionrelative:pages\\autho.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95287168-715E-4758-823F-BF9004DA33EB}|WpfApp1.csproj|C:\\Users\\\u0412\u0410\u0414\u0418\u041C\\Desktop\\3 \u043A\u0443\u0440\u0441\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u043A\u0430 6\\WpfApp1\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{95287168-715E-4758-823F-BF9004DA33EB}|WpfApp1.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95287168-715E-4758-823F-BF9004DA33EB}|WpfApp1.csproj|C:\\Users\\\u0412\u0410\u0414\u0418\u041C\\Desktop\\3 \u043A\u0443\u0440\u0441\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u043A\u0430 6\\WpfApp1\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{95287168-715E-4758-823F-BF9004DA33EB}|WpfApp1.csproj|solutionrelative:app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95287168-715E-4758-823F-BF9004DA33EB}|WpfApp1.csproj|C:\\Users\\\u0412\u0410\u0414\u0418\u041C\\Desktop\\3 \u043A\u0443\u0440\u0441\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u043A\u0430 6\\WpfApp1\\pages\\client.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95287168-715E-4758-823F-BF9004DA33EB}|WpfApp1.csproj|solutionrelative:pages\\client.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|WpfApp1||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95287168-715E-4758-823F-BF9004DA33EB}|WpfApp1.csproj|C:\\Users\\\u0412\u0410\u0414\u0418\u041C\\Desktop\\3 \u043A\u0443\u0440\u0441\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u043A\u0430 6\\WpfApp1\\captchagenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95287168-715E-4758-823F-BF9004DA33EB}|WpfApp1.csproj|solutionrelative:captchagenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95287168-715E-4758-823F-BF9004DA33EB}|WpfApp1.csproj|C:\\Users\\\u0412\u0410\u0414\u0418\u041C\\Desktop\\3 \u043A\u0443\u0440\u0441\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u043A\u0430 6\\WpfApp1\\passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95287168-715E-4758-823F-BF9004DA33EB}|WpfApp1.csproj|solutionrelative:passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95287168-715E-4758-823F-BF9004DA33EB}|WpfApp1.csproj|C:\\Users\\\u0412\u0410\u0414\u0418\u041C\\Desktop\\3 \u043A\u0443\u0440\u0441\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u043A\u0430 6\\WpfApp1\\pages\\client.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{95287168-715E-4758-823F-BF9004DA33EB}|WpfApp1.csproj|solutionrelative:pages\\client.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95287168-715E-4758-823F-BF9004DA33EB}|WpfApp1.csproj|C:\\Users\\\u0412\u0410\u0414\u0418\u041C\\Desktop\\3 \u043A\u0443\u0440\u0441\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u043A\u0430 6\\WpfApp1\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95287168-715E-4758-823F-BF9004DA33EB}|WpfApp1.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95287168-715E-4758-823F-BF9004DA33EB}|WpfApp1.csproj|C:\\Users\\\u0412\u0410\u0414\u0418\u041C\\Desktop\\3 \u043A\u0443\u0440\u0441\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u043A\u0430 6\\WpfApp1\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{95287168-715E-4758-823F-BF9004DA33EB}|WpfApp1.csproj|solutionrelative:app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95287168-715E-4758-823F-BF9004DA33EB}|WpfApp1.csproj|C:\\Users\\\u0412\u0410\u0414\u0418\u041C\\Desktop\\3 \u043A\u0443\u0440\u0441\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u043A\u0430 6\\WpfApp1\\models\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{95287168-715E-4758-823F-BF9004DA33EB}|WpfApp1.csproj|solutionrelative:models\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmployeeValidator.cs",
+              "DocumentMoniker": "C:\\Users\\\u0412\u0410\u0414\u0418\u041C\\Desktop\\3 \u043A\u0443\u0440\u0441\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u043A\u0430 6\\WpfApp1\\Validators\\EmployeeValidator.cs",
+              "RelativeDocumentMoniker": "Validators\\EmployeeValidator.cs",
+              "ToolTip": "C:\\Users\\\u0412\u0410\u0414\u0418\u041C\\Desktop\\3 \u043A\u0443\u0440\u0441\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u043A\u0430 6\\WpfApp1\\Validators\\EmployeeValidator.cs",
+              "RelativeToolTip": "Validators\\EmployeeValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T11:24:37.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\\u0412\u0410\u0414\u0418\u041C\\Desktop\\3 \u043A\u0443\u0440\u0441\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u043A\u0430 6\\WpfApp1\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\\u0412\u0410\u0414\u0418\u041C\\Desktop\\3 \u043A\u0443\u0440\u0441\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u043A\u0430 6\\WpfApp1\\Models\\Employee.cs",
+              "RelativeToolTip": "Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T11:23:20.423Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AdminStaffEdit.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u0412\u0410\u0414\u0418\u041C\\Desktop\\3 \u043A\u0443\u0440\u0441\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u043A\u0430 6\\WpfApp1\\Pages\\Admin\\AdminStaffEdit.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\Admin\\AdminStaffEdit.xaml.cs",
+              "ToolTip": "C:\\Users\\\u0412\u0410\u0414\u0418\u041C\\Desktop\\3 \u043A\u0443\u0440\u0441\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u043A\u0430 6\\WpfApp1\\Pages\\Admin\\AdminStaffEdit.xaml.cs",
+              "RelativeToolTip": "Pages\\Admin\\AdminStaffEdit.xaml.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAwwKIAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T05:25:19.462Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AdminStaffList.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u0412\u0410\u0414\u0418\u041C\\Desktop\\3 \u043A\u0443\u0440\u0441\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u043A\u0430 6\\WpfApp1\\Pages\\Admin\\AdminStaffList.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\Admin\\AdminStaffList.xaml.cs",
+              "ToolTip": "C:\\Users\\\u0412\u0410\u0414\u0418\u041C\\Desktop\\3 \u043A\u0443\u0440\u0441\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u043A\u0430 6\\WpfApp1\\Pages\\Admin\\AdminStaffList.xaml.cs",
+              "RelativeToolTip": "Pages\\Admin\\AdminStaffList.xaml.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAYwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T05:17:41.647Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AdminStaffEdit.xaml",
+              "DocumentMoniker": "C:\\Users\\\u0412\u0410\u0414\u0418\u041C\\Desktop\\3 \u043A\u0443\u0440\u0441\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u043A\u0430 6\\WpfApp1\\Pages\\Admin\\AdminStaffEdit.xaml",
+              "RelativeDocumentMoniker": "Pages\\Admin\\AdminStaffEdit.xaml",
+              "ToolTip": "C:\\Users\\\u0412\u0410\u0414\u0418\u041C\\Desktop\\3 \u043A\u0443\u0440\u0441\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u043A\u0430 6\\WpfApp1\\Pages\\Admin\\AdminStaffEdit.xaml",
+              "RelativeToolTip": "Pages\\Admin\\AdminStaffEdit.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-15T05:16:09.584Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AdminStaffList.xaml",
+              "DocumentMoniker": "C:\\Users\\\u0412\u0410\u0414\u0418\u041C\\Desktop\\3 \u043A\u0443\u0440\u0441\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u043A\u0430 6\\WpfApp1\\Pages\\Admin\\AdminStaffList.xaml",
+              "RelativeDocumentMoniker": "Pages\\Admin\\AdminStaffList.xaml",
+              "ToolTip": "C:\\Users\\\u0412\u0410\u0414\u0418\u041C\\Desktop\\3 \u043A\u0443\u0440\u0441\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u043A\u0430 6\\WpfApp1\\Pages\\Admin\\AdminStaffList.xaml",
+              "RelativeToolTip": "Pages\\Admin\\AdminStaffList.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-15T05:15:00.764Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Register.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u0412\u0410\u0414\u0418\u041C\\Desktop\\3 \u043A\u0443\u0440\u0441\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u043A\u0430 6\\WpfApp1\\Pages\\Register.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\Register.xaml.cs",
+              "ToolTip": "C:\\Users\\\u0412\u0410\u0414\u0418\u041C\\Desktop\\3 \u043A\u0443\u0440\u0441\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u043A\u0430 6\\WpfApp1\\Pages\\Register.xaml.cs",
+              "RelativeToolTip": "Pages\\Register.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T04:55:01.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Register.xaml",
+              "DocumentMoniker": "C:\\Users\\\u0412\u0410\u0414\u0418\u041C\\Desktop\\3 \u043A\u0443\u0440\u0441\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u043A\u0430 6\\WpfApp1\\Pages\\Register.xaml",
+              "RelativeDocumentMoniker": "Pages\\Register.xaml",
+              "ToolTip": "C:\\Users\\\u0412\u0410\u0414\u0418\u041C\\Desktop\\3 \u043A\u0443\u0440\u0441\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u043A\u0430 6\\WpfApp1\\Pages\\Register.xaml",
+              "RelativeToolTip": "Pages\\Register.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-10T04:53:46.963Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "WpfApp1",
+              "DocumentMoniker": "C:\\Users\\\u0412\u0410\u0414\u0418\u041C\\Desktop\\3 \u043A\u0443\u0440\u0441\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u043A\u0430 6\\WpfApp1\\WpfApp1.csproj",
+              "RelativeDocumentMoniker": "WpfApp1.csproj",
+              "ToolTip": "C:\\Users\\\u0412\u0410\u0414\u0418\u041C\\Desktop\\3 \u043A\u0443\u0440\u0441\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u043A\u0430 6\\WpfApp1\\WpfApp1.csproj",
+              "RelativeToolTip": "WpfApp1.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-10T04:50:13.984Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CaptchaGenerator.cs",
+              "DocumentMoniker": "C:\\Users\\\u0412\u0410\u0414\u0418\u041C\\Desktop\\3 \u043A\u0443\u0440\u0441\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u043A\u0430 6\\WpfApp1\\CaptchaGenerator.cs",
+              "RelativeDocumentMoniker": "CaptchaGenerator.cs",
+              "ToolTip": "C:\\Users\\\u0412\u0410\u0414\u0418\u041C\\Desktop\\3 \u043A\u0443\u0440\u0441\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u043A\u0430 6\\WpfApp1\\CaptchaGenerator.cs",
+              "RelativeToolTip": "CaptchaGenerator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T04:21:19.63Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Autho.xaml",
+              "DocumentMoniker": "C:\\Users\\\u0412\u0410\u0414\u0418\u041C\\Desktop\\3 \u043A\u0443\u0440\u0441\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u043A\u0430 6\\WpfApp1\\Pages\\Autho.xaml",
+              "RelativeDocumentMoniker": "Pages\\Autho.xaml",
+              "ToolTip": "C:\\Users\\\u0412\u0410\u0414\u0418\u041C\\Desktop\\3 \u043A\u0443\u0440\u0441\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u043A\u0430 6\\WpfApp1\\Pages\\Autho.xaml",
+              "RelativeToolTip": "Pages\\Autho.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-05T01:57:57.424Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PasswordHasher.cs",
+              "DocumentMoniker": "C:\\Users\\\u0412\u0410\u0414\u0418\u041C\\Desktop\\3 \u043A\u0443\u0440\u0441\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u043A\u0430 6\\WpfApp1\\PasswordHasher.cs",
+              "RelativeDocumentMoniker": "PasswordHasher.cs",
+              "ToolTip": "C:\\Users\\\u0412\u0410\u0414\u0418\u041C\\Desktop\\3 \u043A\u0443\u0440\u0441\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u043A\u0430 6\\WpfApp1\\PasswordHasher.cs",
+              "RelativeToolTip": "PasswordHasher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T03:03:26.155Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\\u0412\u0410\u0414\u0418\u041C\\Desktop\\3 \u043A\u0443\u0440\u0441\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u043A\u0430 6\\WpfApp1\\App.xaml",
+              "RelativeDocumentMoniker": "App.xaml",
+              "ToolTip": "C:\\Users\\\u0412\u0410\u0414\u0418\u041C\\Desktop\\3 \u043A\u0443\u0440\u0441\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u043A\u0430 6\\WpfApp1\\App.xaml",
+              "RelativeToolTip": "App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-05T02:50:30.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Client.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u0412\u0410\u0414\u0418\u041C\\Desktop\\3 \u043A\u0443\u0440\u0441\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u043A\u0430 6\\WpfApp1\\Pages\\Client.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\Client.xaml.cs",
+              "ToolTip": "C:\\Users\\\u0412\u0410\u0414\u0418\u041C\\Desktop\\3 \u043A\u0443\u0440\u0441\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u043A\u0430 6\\WpfApp1\\Pages\\Client.xaml.cs",
+              "RelativeToolTip": "Pages\\Client.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T02:48:21.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Model1.edmx [Diagram1]",
+              "DocumentMoniker": "C:\\Users\\\u0412\u0410\u0414\u0418\u041C\\Desktop\\3 \u043A\u0443\u0440\u0441\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u043A\u0430 6\\WpfApp1\\Models\\Model1.edmx",
+              "RelativeDocumentMoniker": "Models\\Model1.edmx",
+              "ToolTip": "C:\\Users\\\u0412\u0410\u0414\u0418\u041C\\Desktop\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u043A\u0430 6\\WpfApp1\\Models\\Model1.edmx [Diagram1]",
+              "RelativeToolTip": "..\\..\\..\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u043A\u0430 6\\WpfApp1\\Models\\Model1.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2025-11-05T02:15:31.648Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\\u0412\u0410\u0414\u0418\u041C\\Desktop\\3 \u043A\u0443\u0440\u0441\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u043A\u0430 6\\WpfApp1\\App.config",
+              "RelativeDocumentMoniker": "App.config",
+              "ToolTip": "C:\\Users\\\u0412\u0410\u0414\u0418\u041C\\Desktop\\3 \u043A\u0443\u0440\u0441\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u043A\u0430 6\\WpfApp1\\App.config",
+              "RelativeToolTip": "App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-11-05T02:14:00.543Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Autho.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u0412\u0410\u0414\u0418\u041C\\Desktop\\3 \u043A\u0443\u0440\u0441\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u043A\u0430 6\\WpfApp1\\Pages\\Autho.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\Autho.xaml.cs",
+              "ToolTip": "C:\\Users\\\u0412\u0410\u0414\u0418\u041C\\Desktop\\3 \u043A\u0443\u0440\u0441\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u043A\u0430 6\\WpfApp1\\Pages\\Autho.xaml.cs",
+              "RelativeToolTip": "Pages\\Autho.xaml.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAmwHQAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T01:59:21.932Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Client.xaml",
+              "DocumentMoniker": "C:\\Users\\\u0412\u0410\u0414\u0418\u041C\\Desktop\\3 \u043A\u0443\u0440\u0441\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u043A\u0430 6\\WpfApp1\\Pages\\Client.xaml",
+              "RelativeDocumentMoniker": "Pages\\Client.xaml",
+              "ToolTip": "C:\\Users\\\u0412\u0410\u0414\u0418\u041C\\Desktop\\3 \u043A\u0443\u0440\u0441\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u043A\u0430 6\\WpfApp1\\Pages\\Client.xaml",
+              "RelativeToolTip": "Pages\\Client.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-05T01:58:14.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u0412\u0410\u0414\u0418\u041C\\Desktop\\3 \u043A\u0443\u0440\u0441\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u043A\u0430 6\\WpfApp1\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "C:\\Users\\\u0412\u0410\u0414\u0418\u041C\\Desktop\\3 \u043A\u0443\u0440\u0441\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u043A\u0430 6\\WpfApp1\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-29T11:44:56.986Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u0412\u0410\u0414\u0418\u041C\\Desktop\\3 \u043A\u0443\u0440\u0441\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u043A\u0430 6\\WpfApp1\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u0412\u0410\u0414\u0418\u041C\\Desktop\\3 \u043A\u0443\u0440\u0441\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u043A\u0430 6\\WpfApp1\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAWwB8AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T11:44:55.32Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

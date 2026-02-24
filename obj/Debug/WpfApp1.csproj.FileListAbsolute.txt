@@ -1,0 +1,64 @@
+C:\Users\ВАДИМ\Desktop\Практичка 6\WpfApp1\obj\Debug\WpfApp1.csproj.AssemblyReference.cache
+C:\Users\ВАДИМ\Desktop\Практичка 6\WpfApp1\obj\Debug\MainWindow.g.cs
+C:\Users\ВАДИМ\Desktop\Практичка 6\WpfApp1\obj\Debug\Pages\Autho.g.cs
+C:\Users\ВАДИМ\Desktop\Практичка 6\WpfApp1\obj\Debug\Pages\Client.g.cs
+C:\Users\ВАДИМ\Desktop\Практичка 6\WpfApp1\obj\Debug\App.g.cs
+C:\Users\ВАДИМ\Desktop\Практичка 6\WpfApp1\obj\Debug\WpfApp1_MarkupCompile.cache
+C:\Users\ВАДИМ\Desktop\Практичка 6\WpfApp1\obj\Debug\WpfApp1_MarkupCompile.lref
+C:\Users\ВАДИМ\Desktop\Практичка 6\WpfApp1\obj\Debug\WpfApp1_Content.g.cs
+C:\Users\ВАДИМ\Desktop\Практичка 6\WpfApp1\bin\Debug\WpfApp1.exe.config
+C:\Users\ВАДИМ\Desktop\Практичка 6\WpfApp1\bin\Debug\WpfApp1.exe
+C:\Users\ВАДИМ\Desktop\Практичка 6\WpfApp1\bin\Debug\WpfApp1.pdb
+C:\Users\ВАДИМ\Desktop\Практичка 6\WpfApp1\bin\Debug\EntityFramework.dll
+C:\Users\ВАДИМ\Desktop\Практичка 6\WpfApp1\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\ВАДИМ\Desktop\Практичка 6\WpfApp1\bin\Debug\EntityFramework.xml
+C:\Users\ВАДИМ\Desktop\Практичка 6\WpfApp1\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\ВАДИМ\Desktop\Практичка 6\WpfApp1\bin\Debug\ru\EntityFramework.resources.dll
+C:\Users\ВАДИМ\Desktop\Практичка 6\WpfApp1\obj\Debug\MainWindow.baml
+C:\Users\ВАДИМ\Desktop\Практичка 6\WpfApp1\obj\Debug\Pages\Autho.baml
+C:\Users\ВАДИМ\Desktop\Практичка 6\WpfApp1\obj\Debug\Pages\Client.baml
+C:\Users\ВАДИМ\Desktop\Практичка 6\WpfApp1\obj\Debug\WpfApp1.g.resources
+C:\Users\ВАДИМ\Desktop\Практичка 6\WpfApp1\obj\Debug\WpfApp1.Properties.Resources.resources
+C:\Users\ВАДИМ\Desktop\Практичка 6\WpfApp1\obj\Debug\WpfApp1.csproj.GenerateResource.cache
+C:\Users\ВАДИМ\Desktop\Практичка 6\WpfApp1\obj\Debug\WpfApp1.csproj.CoreCompileInputs.cache
+C:\Users\ВАДИМ\Desktop\Практичка 6\WpfApp1\obj\Debug\WpfApp1.csproj.Up2Date
+C:\Users\ВАДИМ\Desktop\Практичка 6\WpfApp1\obj\Debug\WpfApp1.exe
+C:\Users\ВАДИМ\Desktop\Практичка 6\WpfApp1\obj\Debug\WpfApp1.pdb
+C:\Users\ВАДИМ\Desktop\Практичка 6\WpfApp1\obj\Debug\WpfApp1.exe.config
+C:\Users\ВАДИМ\Desktop\Практичка 6\WpfApp1\obj\Debug\App.baml
+C:\Users\ВАДИМ\Desktop\Практичка 6\WpfApp1\obj\Debug\Pages\Register.g.cs
+C:\Users\ВАДИМ\Desktop\Практичка 6\WpfApp1\obj\Debug\Pages\Register.baml
+C:\Users\ВАДИМ\Desktop\3 курс\Практичка 6\WpfApp1\bin\Debug\WpfApp1.exe.config
+C:\Users\ВАДИМ\Desktop\3 курс\Практичка 6\WpfApp1\bin\Debug\WpfApp1.exe
+C:\Users\ВАДИМ\Desktop\3 курс\Практичка 6\WpfApp1\bin\Debug\WpfApp1.pdb
+C:\Users\ВАДИМ\Desktop\3 курс\Практичка 6\WpfApp1\bin\Debug\EntityFramework.dll
+C:\Users\ВАДИМ\Desktop\3 курс\Практичка 6\WpfApp1\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\ВАДИМ\Desktop\3 курс\Практичка 6\WpfApp1\bin\Debug\EntityFramework.xml
+C:\Users\ВАДИМ\Desktop\3 курс\Практичка 6\WpfApp1\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\ВАДИМ\Desktop\3 курс\Практичка 6\WpfApp1\bin\Debug\ru\EntityFramework.resources.dll
+C:\Users\ВАДИМ\Desktop\3 курс\Практичка 6\WpfApp1\obj\Debug\WpfApp1.csproj.AssemblyReference.cache
+C:\Users\ВАДИМ\Desktop\3 курс\Практичка 6\WpfApp1\obj\Debug\Pages\Admin\AdminStaffEdit.baml
+C:\Users\ВАДИМ\Desktop\3 курс\Практичка 6\WpfApp1\obj\Debug\Pages\Admin\AdminStaffList.baml
+C:\Users\ВАДИМ\Desktop\3 курс\Практичка 6\WpfApp1\obj\Debug\Pages\Autho.baml
+C:\Users\ВАДИМ\Desktop\3 курс\Практичка 6\WpfApp1\obj\Debug\Pages\Register.baml
+C:\Users\ВАДИМ\Desktop\3 курс\Практичка 6\WpfApp1\obj\Debug\App.baml
+C:\Users\ВАДИМ\Desktop\3 курс\Практичка 6\WpfApp1\obj\Debug\MainWindow.g.cs
+C:\Users\ВАДИМ\Desktop\3 курс\Практичка 6\WpfApp1\obj\Debug\Pages\Admin\AdminStaffEdit.g.cs
+C:\Users\ВАДИМ\Desktop\3 курс\Практичка 6\WpfApp1\obj\Debug\Pages\Admin\AdminStaffList.g.cs
+C:\Users\ВАДИМ\Desktop\3 курс\Практичка 6\WpfApp1\obj\Debug\Pages\Autho.g.cs
+C:\Users\ВАДИМ\Desktop\3 курс\Практичка 6\WpfApp1\obj\Debug\Pages\Client.g.cs
+C:\Users\ВАДИМ\Desktop\3 курс\Практичка 6\WpfApp1\obj\Debug\Pages\Register.g.cs
+C:\Users\ВАДИМ\Desktop\3 курс\Практичка 6\WpfApp1\obj\Debug\App.g.cs
+C:\Users\ВАДИМ\Desktop\3 курс\Практичка 6\WpfApp1\obj\Debug\WpfApp1_Content.g.cs
+C:\Users\ВАДИМ\Desktop\3 курс\Практичка 6\WpfApp1\obj\Debug\WpfApp1_MarkupCompile.cache
+C:\Users\ВАДИМ\Desktop\3 курс\Практичка 6\WpfApp1\obj\Debug\WpfApp1_MarkupCompile.lref
+C:\Users\ВАДИМ\Desktop\3 курс\Практичка 6\WpfApp1\obj\Debug\MainWindow.baml
+C:\Users\ВАДИМ\Desktop\3 курс\Практичка 6\WpfApp1\obj\Debug\Pages\Client.baml
+C:\Users\ВАДИМ\Desktop\3 курс\Практичка 6\WpfApp1\obj\Debug\WpfApp1.g.resources
+C:\Users\ВАДИМ\Desktop\3 курс\Практичка 6\WpfApp1\obj\Debug\WpfApp1.Properties.Resources.resources
+C:\Users\ВАДИМ\Desktop\3 курс\Практичка 6\WpfApp1\obj\Debug\WpfApp1.csproj.GenerateResource.cache
+C:\Users\ВАДИМ\Desktop\3 курс\Практичка 6\WpfApp1\obj\Debug\WpfApp1.csproj.CoreCompileInputs.cache
+C:\Users\ВАДИМ\Desktop\3 курс\Практичка 6\WpfApp1\obj\Debug\WpfApp1.csproj.Up2Date
+C:\Users\ВАДИМ\Desktop\3 курс\Практичка 6\WpfApp1\obj\Debug\WpfApp1.exe
+C:\Users\ВАДИМ\Desktop\3 курс\Практичка 6\WpfApp1\obj\Debug\WpfApp1.pdb
+C:\Users\ВАДИМ\Desktop\3 курс\Практичка 6\WpfApp1\obj\Debug\WpfApp1.exe.config
